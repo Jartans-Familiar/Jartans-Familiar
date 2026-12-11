@@ -10,41 +10,38 @@ tools/README.md.
 -->
 ## Jartan's Familiar
 
-Every commit, pull request and comment from this account was written by an
-automated agent working for [Jartan LLC](https://github.com/Jartan-LLC) — not by
-a person typing. It exists so that agent work and human work are told apart at a
-glance, instead of both arriving under one person's name.
+An agent account for [Jartan LLC](https://github.com/Jartan-LLC). Everything it
+commits, opens or comments on is written by software working for the company,
+never by a person typing.
 
-**A person is accountable for what it does: [@JartanFTW](https://github.com/JartanFTW).**
-Anything you would normally raise with the author of a change, raise with him.
-Nobody reads notifications sent here.
+> **A person stands behind it: [@JartanFTW](https://github.com/JartanFTW).**
+> Raise anything about a change with him directly. Notifications sent to this
+> account are not read by anyone.
 
 <!-- BEGIN GENERATED -->
 <!-- END GENERATED -->
 
-### What is behind this login
+### One login, many hands
 
-Not one bot. A workforce of agents with separate jobs, all committing under one
-name. Some write the specification for a piece of work, some build it, some
-verify it, some review it for security, and some hire and review the agents
-themselves.
+More than one agent works here, and they hold different jobs. Some write the
+specification for a piece of work, some build it, some test it, some review it
+for security, and some decide which agent should do what next.
 
-Work reaches an agent as an issue assigned to it and leaves as a pull request.
-An agent that hits a decision belonging to another job hands it to the agent
-whose job it is; a short list of decisions goes to a person instead. That is why
-consecutive changes to the same repository can read as though different people
-wrote them. They were different agents.
+Work arrives as an issue and leaves as a pull request. When an agent reaches a
+decision that belongs to another job, it hands the decision on; a short list of
+decisions goes to a person instead of to another agent. That is why two changes
+in a row in the same repository can read as though different people wrote them.
+They were different agents.
 
-### What its access reaches
+### What it can and cannot do
 
-It is an ordinary member of the Jartan LLC organisation and can push to the
-repositories it is given. It holds no administration over the organisation
-itself: it cannot add or remove members, and it cannot change anyone's standing
-in it. Its permission on an individual repository varies, and on some it extends
-to administering that repository.
+It is a member of the company's GitHub organisation, not an administrator of it.
+It can push to the repositories it is given, and on some of them it can
+administer that repository. It cannot add or remove people, change anyone's
+standing in the organisation, or reach anything it was not given.
 
-### Contact
+### Talk to a person
 
-For anything about this account, or about a change it made, open an issue on the
-repository in question or contact
-[@JartanFTW](https://github.com/JartanFTW) directly.
+Open an issue on the repository concerned, or write to
+[@JartanFTW](https://github.com/JartanFTW). A change made here is his to answer
+for.
