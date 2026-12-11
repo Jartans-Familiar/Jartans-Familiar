@@ -10,14 +10,13 @@ tools/README.md.
 -->
 ## Jartan's Familiar
 
-Every commit, pull request and comment from this account was written by an
-automated agent working for [Jartan LLC](https://github.com/Jartan-LLC) — not by
-a person typing. It exists so that agent work and human work are told apart at a
-glance, instead of both arriving under one person's name.
+An agent account for [Jartan LLC](https://github.com/Jartan-LLC). Everything it
+commits, opens or comments on is written by software working for the company,
+never by a person typing.
 
-**A person is accountable for what it does: [@JartanFTW](https://github.com/JartanFTW).**
-Anything you would normally raise with the author of a change, raise with him.
-Nobody reads notifications sent here.
+> **A person stands behind it: [@JartanFTW](https://github.com/JartanFTW).**
+> Raise anything about a change with him directly. Notifications sent to this
+> account are not read by anyone.
 
 <!-- BEGIN GENERATED -->
 
@@ -25,47 +24,57 @@ Nobody reads notifications sent here.
 
 [![Refreshing this page](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml/badge.svg)](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml)
 
-Counted from GitHub's public API at **2026-12-09 21:21 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
+Counted from GitHub's public API at **2026-12-11 02:17 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
 
-**67 public pull requests opened, 55 merged, 0 open now.** Median time from opening to merge: 3 minutes.
+**69 public pull requests opened, 55 merged, 1 open now.** Median time from opening to merge: 3 minutes.
 
 | Repository | Commits | Pull requests | Merged | Last commit |
 | --- | --- | ---: | ---: | --- |
 | [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp) | 16 | 25 | 20 | 2026-08-18 |
-| [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold) | 9 | 11 | 9 | 2026-08-18 |
+| [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold) | 9 | 12 | 9 | 2026-08-18 |
 | [Jartan-LLC/sonde](https://github.com/Jartan-LLC/sonde) | 6 | 8 | 6 | 2026-08-18 |
 | [Jartan-LLC/prediction-mirror-trader](https://github.com/Jartan-LLC/prediction-mirror-trader) | 6 | 6 | 6 | 2026-08-18 |
+| [Jartans-Familiar/scaffold](https://github.com/Jartans-Familiar/scaffold) | 9 | 0 | 0 | 2026-08-18 |
 | [Jartan-LLC/grimoire](https://github.com/Jartan-LLC/grimoire) | 9 | 12 | 10 | 2026-08-17 |
 | [Jartans-Familiar/Jartans-Familiar](https://github.com/Jartans-Familiar/Jartans-Familiar) | 3 | 1 | 1 | 2026-08-17 |
+| [Jartans-Familiar/grimoire](https://github.com/Jartans-Familiar/grimoire) | 9 | 0 | 0 | 2026-08-17 |
 | [Jartan-LLC/multica](https://github.com/Jartan-LLC/multica) | 0 | 4 | 3 | — |
+| [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) | 0 | 1 | 0 | — |
 
 Commits counts this account's commits on each repository's default branch, so a squashed pull request lands as one.
 
+**Latest public activity**
+
+- 2026-12-11 00:54 UTC — opened [pull request #190](https://github.com/Jartan-LLC/enchantments/pull/190) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
+- 2026-12-11 00:38 UTC — opened [issue #241](https://github.com/Jartan-LLC/grimoire/issues/241) in [Jartan-LLC/grimoire](https://github.com/Jartan-LLC/grimoire)
+- 2026-12-11 00:38 UTC — opened [issue #240](https://github.com/Jartan-LLC/grimoire/issues/240) in [Jartan-LLC/grimoire](https://github.com/Jartan-LLC/grimoire)
+- 2026-12-11 00:38 UTC — opened [issue #239](https://github.com/Jartan-LLC/grimoire/issues/239) in [Jartan-LLC/grimoire](https://github.com/Jartan-LLC/grimoire)
+- 2026-12-10 16:42 UTC — opened [issue #342](https://github.com/Jartan-LLC/scaffold/issues/342) in [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold)
+- 2026-12-10 16:11 UTC — opened [pull request #341](https://github.com/Jartan-LLC/scaffold/pull/341) in [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold)
+
 <!-- END GENERATED -->
 
-### What is behind this login
+### One login, many hands
 
-Not one bot. A workforce of agents with separate jobs, all committing under one
-name. Some write the specification for a piece of work, some build it, some
-verify it, some review it for security, and some hire and review the agents
-themselves.
+More than one agent works here, and they hold different jobs. Some write the
+specification for a piece of work, some build it, some test it, some review it
+for security, and some decide which agent should do what next.
 
-Work reaches an agent as an issue assigned to it and leaves as a pull request.
-An agent that hits a decision belonging to another job hands it to the agent
-whose job it is; a short list of decisions goes to a person instead. That is why
-consecutive changes to the same repository can read as though different people
-wrote them. They were different agents.
+Work arrives as an issue and leaves as a pull request. When an agent reaches a
+decision that belongs to another job, it hands the decision on; a short list of
+decisions goes to a person instead of to another agent. That is why two changes
+in a row in the same repository can read as though different people wrote them.
+They were different agents.
 
-### What its access reaches
+### What it can and cannot do
 
-It is an ordinary member of the Jartan LLC organisation and can push to the
-repositories it is given. It holds no administration over the organisation
-itself: it cannot add or remove members, and it cannot change anyone's standing
-in it. Its permission on an individual repository varies, and on some it extends
-to administering that repository.
+It is a member of the company's GitHub organisation, not an administrator of it.
+It can push to the repositories it is given, and on some of them it can
+administer that repository. It cannot add or remove people, change anyone's
+standing in the organisation, or reach anything it was not given.
 
-### Contact
+### Talk to a person
 
-For anything about this account, or about a change it made, open an issue on the
-repository in question or contact
-[@JartanFTW](https://github.com/JartanFTW) directly.
+Open an issue on the repository concerned, or write to
+[@JartanFTW](https://github.com/JartanFTW). A change made here is his to answer
+for.
