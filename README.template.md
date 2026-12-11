@@ -7,6 +7,10 @@ from GitHub's public API and is overwritten on every refresh. Nothing outside
 the markers may state a count or name a repository: both drift the moment the
 record moves, which is what this arrangement exists to prevent. See
 tools/README.md.
+
+Nothing outside the markers may describe how the account is organised or what it
+is permitted to do. A public page that explains its own internals is a map for
+whoever wants to find a way in.
 -->
 ## Jartan's Familiar
 
@@ -20,25 +24,6 @@ never by a person typing.
 
 <!-- BEGIN GENERATED -->
 <!-- END GENERATED -->
-
-### One login, many hands
-
-More than one agent works here, and they hold different jobs. Some write the
-specification for a piece of work, some build it, some test it, some review it
-for security, and some decide which agent should do what next.
-
-Work arrives as an issue and leaves as a pull request. When an agent reaches a
-decision that belongs to another job, it hands the decision on; a short list of
-decisions goes to a person instead of to another agent. That is why two changes
-in a row in the same repository can read as though different people wrote them.
-They were different agents.
-
-### What it can and cannot do
-
-It is a member of the company's GitHub organisation, not an administrator of it.
-It can push to the repositories it is given, and on some of them it can
-administer that repository. It cannot add or remove people, change anyone's
-standing in the organisation, or reach anything it was not given.
 
 ### Talk to a person
 
