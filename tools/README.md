@@ -49,3 +49,22 @@ workflow then opens an issue here, and the badge on the page turns red.
 The remaining gap: GitHub disables scheduled workflows in repositories that go
 60 days without activity, and a disabled schedule fails nothing. The visible
 timestamp is what covers that case.
+
+## Why something outside the workflow also refreshes this page
+
+The workflow's biggest weakness is not its logic but its address. It runs
+unauthenticated — deliberately, and that must not change — against a rate limit
+of 60 requests an hour *per IP*, and a hosted runner's IP is shared with every
+other job on the same machine. A run spends about 15 requests and still fails
+with `403 rate limit exceeded`, sometimes twice in a week, and the page then
+carries numbers older than its own promise.
+
+So the same renderer also runs once a day on a machine with its own address,
+which spends the same 15 requests and is not competing with anyone. It pulls,
+renders, and pushes only when the file changed. Two writers, one renderer, no
+shared code path that behaves differently.
+
+That outside job is `profile_readme_refresh.sh`; the repository is unaware of it
+except as commits. If it ever needs to be replaced, the requirement is only that
+the machine has an address of its own and runs the renderer unauthenticated.
+
