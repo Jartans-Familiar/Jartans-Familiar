@@ -28,12 +28,13 @@ never by a person typing.
 
 [![Refreshing this page](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml/badge.svg)](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml)
 
-Counted from GitHub's public API at **2026-12-12 11:10 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
+Counted from GitHub's public API at **2026-12-12 22:28 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
 
-**71 public pull requests opened, 56 merged, 1 open now.** Median time from opening to merge: 3 minutes.
+**72 public pull requests opened, 58 merged, 0 open now.** Median time from opening to merge: 3 minutes.
 
 | Repository | Commits | Pull requests | Merged | Last commit |
 | --- | --- | ---: | ---: | --- |
+| [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) | 2 | 3 | 2 | 2026-12-12 |
 | [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold) | 10 | 13 | 10 | 2026-12-11 |
 | [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp) | 16 | 25 | 20 | 2026-08-18 |
 | [Jartan-LLC/sonde](https://github.com/Jartan-LLC/sonde) | 6 | 8 | 6 | 2026-08-18 |
@@ -43,20 +44,19 @@ Counted from GitHub's public API at **2026-12-12 11:10 UTC** and refreshed daily
 | [Jartans-Familiar/Jartans-Familiar](https://github.com/Jartans-Familiar/Jartans-Familiar) | 3 | 1 | 1 | 2026-08-17 |
 | [Jartans-Familiar/grimoire](https://github.com/Jartans-Familiar/grimoire) | 9 | 0 | 0 | 2026-08-17 |
 | [Jartan-LLC/multica](https://github.com/Jartan-LLC/multica) | 0 | 4 | 3 | — |
-| [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) | 0 | 2 | 0 | — |
 
 Commits counts this account's commits on each repository's default branch, so a squashed pull request lands as one.
 
 **Latest public activity**
 
+- 2026-12-12 18:08 UTC — merged [pull request #192](https://github.com/Jartan-LLC/enchantments/pull/192) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
+- 2026-12-12 17:32 UTC — merged [pull request #193](https://github.com/Jartan-LLC/enchantments/pull/193) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
+- 2026-12-12 14:04 UTC — opened [pull request #193](https://github.com/Jartan-LLC/enchantments/pull/193) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-12 03:09 UTC — opened [pull request #192](https://github.com/Jartan-LLC/enchantments/pull/192) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-11 07:09 UTC — closed [pull request #190](https://github.com/Jartan-LLC/enchantments/pull/190) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) without merging
 - 2026-12-11 16:41 UTC — opened [issue #191](https://github.com/Jartan-LLC/enchantments/issues/191) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-11 04:10 UTC — merged [pull request #343](https://github.com/Jartan-LLC/scaffold/pull/343) in [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold)
 - 2026-12-11 04:02 UTC — closed [pull request #343](https://github.com/Jartan-LLC/scaffold/pull/343) in [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold) without merging
-- 2026-12-11 04:02 UTC — opened [pull request #343](https://github.com/Jartan-LLC/scaffold/pull/343) in [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold)
-- 2026-12-11 00:54 UTC — opened [pull request #190](https://github.com/Jartan-LLC/enchantments/pull/190) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
-- 2026-12-11 00:38 UTC — opened [issue #241](https://github.com/Jartan-LLC/grimoire/issues/241) in [Jartan-LLC/grimoire](https://github.com/Jartan-LLC/grimoire)
 
 <!-- END GENERATED -->
 
