@@ -28,13 +28,13 @@ never by a person typing.
 
 [![Refreshing this page](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml/badge.svg)](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml)
 
-Counted from GitHub's public API at **2026-12-18 13:00 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
+Counted from GitHub's public API at **2026-12-19 11:10 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
 
-**73 public pull requests opened, 58 merged, 1 open now.** Median time from opening to merge: 3 minutes.
+**74 public pull requests opened, 59 merged, 1 open now.** Median time from opening to merge: 3 minutes.
 
 | Repository | Commits | Pull requests | Merged | Last commit |
 | --- | --- | ---: | ---: | --- |
-| [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) | 2 | 4 | 2 | 2026-12-12 |
+| [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) | 3 | 4 | 3 | 2026-12-18 |
 | [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold) | 10 | 13 | 10 | 2026-12-11 |
 | [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp) | 16 | 25 | 20 | 2026-08-18 |
 | [Jartan-LLC/sonde](https://github.com/Jartan-LLC/sonde) | 6 | 8 | 6 | 2026-08-18 |
@@ -44,19 +44,20 @@ Counted from GitHub's public API at **2026-12-18 13:00 UTC** and refreshed daily
 | [Jartans-Familiar/Jartans-Familiar](https://github.com/Jartans-Familiar/Jartans-Familiar) | 3 | 1 | 1 | 2026-08-17 |
 | [Jartans-Familiar/grimoire](https://github.com/Jartans-Familiar/grimoire) | 9 | 0 | 0 | 2026-08-17 |
 | [Jartan-LLC/multica](https://github.com/Jartan-LLC/multica) | 0 | 4 | 3 | — |
+| [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync) | 0 | 1 | 0 | — |
 
 Commits counts this account's commits on each repository's default branch, so a squashed pull request lands as one.
 
 **Latest public activity**
 
+- 2026-12-19 05:24 UTC — opened [pull request #111](https://github.com/Jartan-LLC/claude-sync/pull/111) in [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync)
+- 2026-12-18 17:37 UTC — merged [pull request #200](https://github.com/Jartan-LLC/enchantments/pull/200) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-18 05:24 UTC — opened [pull request #200](https://github.com/Jartan-LLC/enchantments/pull/200) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-13 16:50 UTC — opened [issue #344](https://github.com/Jartan-LLC/scaffold/issues/344) in [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold)
 - 2026-12-12 18:08 UTC — merged [pull request #192](https://github.com/Jartan-LLC/enchantments/pull/192) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-12 17:32 UTC — merged [pull request #193](https://github.com/Jartan-LLC/enchantments/pull/193) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-12 14:04 UTC — opened [pull request #193](https://github.com/Jartan-LLC/enchantments/pull/193) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-12 03:09 UTC — opened [pull request #192](https://github.com/Jartan-LLC/enchantments/pull/192) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
-- 2026-12-11 07:09 UTC — closed [pull request #190](https://github.com/Jartan-LLC/enchantments/pull/190) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) without merging
-- 2026-12-11 16:41 UTC — opened [issue #191](https://github.com/Jartan-LLC/enchantments/issues/191) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 
 <!-- END GENERATED -->
 
