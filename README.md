@@ -28,7 +28,7 @@ never by a person typing.
 
 [![Refreshing this page](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml/badge.svg)](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml)
 
-Counted from GitHub's public API at **2026-12-19 12:31 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
+Counted from GitHub's public API at **2026-12-20 11:10 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
 
 **74 public pull requests opened, 59 merged, 1 open now.** Median time from opening to merge: 3 minutes.
 
@@ -50,14 +50,14 @@ Commits counts this account's commits on each repository's default branch, so a 
 
 **Latest public activity**
 
+- 2026-12-19 19:55 UTC — reviewed [pull request #111](https://github.com/Jartan-LLC/claude-sync/pull/111) in [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync)
+- 2026-12-19 19:55 UTC — reviewed [pull request #111](https://github.com/Jartan-LLC/claude-sync/pull/111) in [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync)
 - 2026-12-19 05:24 UTC — opened [pull request #111](https://github.com/Jartan-LLC/claude-sync/pull/111) in [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync)
 - 2026-12-18 17:37 UTC — merged [pull request #200](https://github.com/Jartan-LLC/enchantments/pull/200) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-18 05:24 UTC — opened [pull request #200](https://github.com/Jartan-LLC/enchantments/pull/200) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-13 16:50 UTC — opened [issue #344](https://github.com/Jartan-LLC/scaffold/issues/344) in [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold)
 - 2026-12-12 18:08 UTC — merged [pull request #192](https://github.com/Jartan-LLC/enchantments/pull/192) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 - 2026-12-12 17:32 UTC — merged [pull request #193](https://github.com/Jartan-LLC/enchantments/pull/193) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
-- 2026-12-12 14:04 UTC — opened [pull request #193](https://github.com/Jartan-LLC/enchantments/pull/193) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
-- 2026-12-12 03:09 UTC — opened [pull request #192](https://github.com/Jartan-LLC/enchantments/pull/192) in [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments)
 
 <!-- END GENERATED -->
 
