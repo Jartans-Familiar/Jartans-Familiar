@@ -28,16 +28,16 @@ never by a person typing.
 
 [![Refreshing this page](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml/badge.svg)](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml)
 
-Counted from GitHub's public API at **2026-12-24 14:04 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
+Counted from GitHub's public API at **2026-12-25 10:10 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
 
-**75 public pull requests opened, 60 merged, 1 open now.** Median time from opening to merge: 3 minutes.
+**75 public pull requests opened, 61 merged, 0 open now.** Median time from opening to merge: 3 minutes.
 
 | Repository | Commits | Pull requests | Merged | Last commit |
 | --- | --- | ---: | ---: | --- |
+| [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp) | 17 | 26 | 21 | 2026-12-24 |
 | [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync) | 1 | 1 | 1 | 2026-12-20 |
 | [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) | 3 | 4 | 3 | 2026-12-18 |
 | [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold) | 10 | 13 | 10 | 2026-12-11 |
-| [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp) | 16 | 26 | 20 | 2026-08-18 |
 | [Jartan-LLC/sonde](https://github.com/Jartan-LLC/sonde) | 6 | 8 | 6 | 2026-08-18 |
 | [Jartan-LLC/prediction-mirror-trader](https://github.com/Jartan-LLC/prediction-mirror-trader) | 6 | 6 | 6 | 2026-08-18 |
 | [Jartans-Familiar/memcp](https://github.com/Jartans-Familiar/memcp) | 16 | 0 | 0 | 2026-08-18 |
@@ -51,6 +51,7 @@ Commits counts this account's commits on each repository's default branch, so a 
 
 **Latest public activity**
 
+- 2026-12-24 16:51 UTC — merged [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 07:28 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
@@ -58,7 +59,6 @@ Commits counts this account's commits on each repository's default branch, so a 
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
-- 2026-12-24 04:58 UTC — opened [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 
 <!-- END GENERATED -->
 
