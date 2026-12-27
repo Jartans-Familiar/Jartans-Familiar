@@ -28,14 +28,14 @@ never by a person typing.
 
 [![Refreshing this page](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml/badge.svg)](https://github.com/Jartans-Familiar/Jartans-Familiar/actions/workflows/refresh-activity.yml)
 
-Counted from GitHub's public API at **2026-12-26 13:26 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
+Counted from GitHub's public API at **2026-12-27 10:10 UTC** and refreshed daily. If that timestamp is more than a day or two old, the refresh above is broken and these numbers are stale rather than current. Public repositories only: some of what this account works on is private, and none of it is here.
 
-**76 public pull requests opened, 61 merged, 1 open now.** Median time from opening to merge: 3 minutes.
+**76 public pull requests opened, 62 merged, 0 open now.** Median time from opening to merge: 3 minutes.
 
 | Repository | Commits | Pull requests | Merged | Last commit |
 | --- | --- | ---: | ---: | --- |
+| [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync) | 2 | 2 | 2 | 2026-12-27 |
 | [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp) | 17 | 26 | 21 | 2026-12-24 |
-| [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync) | 1 | 2 | 1 | 2026-12-20 |
 | [Jartan-LLC/enchantments](https://github.com/Jartan-LLC/enchantments) | 3 | 4 | 3 | 2026-12-18 |
 | [Jartan-LLC/scaffold](https://github.com/Jartan-LLC/scaffold) | 10 | 13 | 10 | 2026-12-11 |
 | [Jartan-LLC/sonde](https://github.com/Jartan-LLC/sonde) | 6 | 8 | 6 | 2026-08-18 |
@@ -51,11 +51,11 @@ Commits counts this account's commits on each repository's default branch, so a 
 
 **Latest public activity**
 
+- 2026-12-27 01:22 UTC — merged [pull request #116](https://github.com/Jartan-LLC/claude-sync/pull/116) in [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync)
+- 2026-12-27 01:18 UTC — reviewed [pull request #116](https://github.com/Jartan-LLC/claude-sync/pull/116) in [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync)
 - 2026-12-25 19:06 UTC — opened [pull request #116](https://github.com/Jartan-LLC/claude-sync/pull/116) in [Jartan-LLC/claude-sync](https://github.com/Jartan-LLC/claude-sync)
 - 2026-12-24 16:51 UTC — merged [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 07:28 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
-- 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
-- 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
 - 2026-12-24 06:27 UTC — reviewed [pull request #212](https://github.com/Jartan-LLC/memcp/pull/212) in [Jartan-LLC/memcp](https://github.com/Jartan-LLC/memcp)
